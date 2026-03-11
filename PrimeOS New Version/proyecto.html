@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Proyecto de Grado - PrimeOS, sistema operativo optimizado para hardware de bajo rendimiento.">
+    <meta name="author" content="Jose Miguel Rondon Nava">
+    <title>Proyecto de Grado - PrimeOS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="ms-header" id="header">
+        <div class="ms-header-inner">
+            <a href="index.html" class="ms-logo">
+                <i class="fas fa-microchip"></i>
+                <span>PrimeOS</span>
+            </a>
+            <span class="ms-site-title">Descarga de software</span>
+        </div>
+    </header>
+
+    <!-- Sub navegación -->
+    <nav class="ms-subnav">
+        <div class="ms-subnav-inner">
+            <button class="ms-mobile-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="ms-subnav-links" id="navLinks">
+                <a href="index.html">Inicio</a>
+                <a href="acerca.html">Acerca de</a>
+                <a href="detalles.html">Detalles Técnicos</a>
+                <a href="descargas.html">Descargas</a>
+                <a href="proyecto.html" class="active">Proyecto</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="ms-hero">
+        <div class="ms-hero-inner">
+            <h1>Proyecto de Grado</h1>
+            <p>Diseño e Implementación de un Sistema Operativo Optimizado para Hardware de Bajo y Medio Recursos.</p>
+        </div>
+    </section>
+
+    <!-- Contenido del Proyecto -->
+    <section class="ms-section ms-section--white">
+        <div class="ms-section-inner">
+            <div class="ms-project-content">
+                <h2>Sobre el Proyecto</h2>
+                <p>PrimeOS fue desarrollado como parte de mi proyecto de grado, titulado: <strong>"Diseño e
+                        Implementación de un Sistema Operativo Optimizado para Hardware de Bajo y Medio
+                        Recursos"</strong>.</p>
+                <p>El objetivo de la investigación fue crear un sistema operativo que maximice la eficiencia de recursos
+                    sin comprometer la funcionalidad.</p>
+                <p>Me cansé de que Windows 10 fuera lento en mi laptop de estudio, así que decidí crear mi propio
+                    sistema operativo. Este proyecto es el resultado de 6 meses de pruebas y errores.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resultados -->
+    <section class="ms-section ms-section--gray">
+        <div class="ms-section-inner">
+            <h2>Resultados de la Investigación</h2>
+            <p>Los resultados demostraron mejoras significativas en el rendimiento general y una reducción notable en el
+                consumo de recursos en comparación con sistemas operativos estándar en hardware similar.</p>
+
+            <div class="ms-stats-row">
+                <div class="ms-stat">
+                    <div class="ms-stat-number">45-60%</div>
+                    <div class="ms-stat-label">Mejora en rendimiento general</div>
+                </div>
+                <div class="ms-stat">
+                    <div class="ms-stat-number">80-95%</div>
+                    <div class="ms-stat-label">Reducción de consumo de recursos</div>
+                </div>
+                <div class="ms-stat">
+                    <div class="ms-stat-number">6</div>
+                    <div class="ms-stat-label">Meses de desarrollo</div>
+                </div>
+            </div>
+
+            <div class="ms-accordion" style="margin-top: 32px;">
+                <div class="ms-accordion-item">
+                    <button class="ms-accordion-header">
+                        <span class="ms-accordion-chevron"><i class="fas fa-chevron-right"></i></span>
+                        Ver presentación del proyecto (haz clic para más información)
+                    </button>
+                    <div class="ms-accordion-body">
+                        <div class="ms-accordion-content">
+                            <p>Puedes acceder a la presentación completa del proyecto para conocer en detalle la
+                                metodología, los resultados y las conclusiones de la investigación.</p>
+                            <div style="margin-top: 16px;">
+                                <a href="PrimeOS_Presentation.html" class="ms-btn"><i class="fas fa-play-circle"
+                                        style="margin-right: 8px;"></i>Ver Presentación</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ms-accordion-item">
+                    <button class="ms-accordion-header">
+                        <span class="ms-accordion-chevron"><i class="fas fa-chevron-right"></i></span>
+                        Descargar documentación del proyecto
+                    </button>
+                    <div class="ms-accordion-body">
+                        <div class="ms-accordion-content">
+                            <p>La documentación completa del proyecto está disponible en formato PDF para descarga.</p>
+                            <div style="margin-top: 16px;">
+                                <a href="https://drive.google.com/file/d/1NvNBvSGUd6BowSVpj-B9LgzQdJQMDYBk/view?usp=drive_link"
+                                    class="ms-btn ms-btn--outline" target="_blank"><i class="fas fa-file-pdf"
+                                        style="margin-right: 8px;"></i>Descargar PDF</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terminal Preview -->
+    <section class="ms-section ms-section--white">
+        <div class="ms-section-inner">
+            <h2>Rendimiento del Sistema</h2>
+            <p>Vista previa del rendimiento de PrimeOS en ejecución:</p>
+
+            <div class="ms-terminal">
+                <div class="ms-terminal-header">
+                    <span class="ms-terminal-dot ms-terminal-dot--red"></span>
+                    <span class="ms-terminal-dot ms-terminal-dot--yellow"></span>
+                    <span class="ms-terminal-dot ms-terminal-dot--green"></span>
+                </div>
+                <div class="ms-terminal-body">
+                    <div class="ms-terminal-line">Sistema: PrimeOS v1.2</div>
+                    <div class="ms-terminal-line">&nbsp;</div>
+                    <div class="ms-terminal-line">Uso de RAM: 550MB / 2GB (30%)</div>
+                    <div class="ms-terminal-line">Uso Mínimo de CPU: 1%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="ms-footer">
+        <div class="ms-footer-inner">
+            <div class="ms-footer-grid">
+                <div class="ms-footer-col">
+                    <h5>PrimeOS</h5>
+                    <a href="index.html">Inicio</a>
+                    <a href="descargas.html">Descargar PrimeOS v1.3</a>
+                    <a href="descargas.html">Descargar PrimeOS v1.2</a>
+                    <a href="detalles.html">Detalles Técnicos</a>
+                </div>
+                <div class="ms-footer-col">
+                    <h5>Información</h5>
+                    <a href="acerca.html">Acerca de PrimeOS</a>
+                    <a href="proyecto.html">Proyecto de Grado</a>
+                    <a href="detalles.html">Arquitectura</a>
+                    <a href="descargas.html">Requisitos del Sistema</a>
+                </div>
+                <div class="ms-footer-col">
+                    <h5>Recursos</h5>
+                    <a href="https://github.com/JoseRondon16" target="_blank">GitHub</a>
+                    <a href="https://drive.google.com/file/d/1NvNBvSGUd6BowSVpj-B9LgzQdJQMDYBk/view?usp=drive_link"
+                        target="_blank">Documentación PDF</a>
+                    <a href="PrimeOS_Presentation.html">Presentación</a>
+                </div>
+                <div class="ms-footer-col">
+                    <h5>Contacto</h5>
+                    <a href="contacto.html">Información de contacto</a>
+                    <a href="mailto:consultasrprime@gmail.com">consultasrprime@gmail.com</a>
+                    <a href="contacto.html">Autor del Proyecto</a>
+                </div>
+            </div>
+        </div>
+        <div class="ms-footer-bottom">
+            <div class="ms-footer-bottom-inner">
+                <div class="ms-footer-left">
+                    <a href="https://github.com/JoseRondon16" class="ms-social-link" title="GitHub"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://drive.google.com/file/d/1NvNBvSGUd6BowSVpj-B9LgzQdJQMDYBk/view?usp=drive_link"
+                        class="ms-social-link" title="Documentación PDF"><i class="fas fa-file-pdf"></i></a>
+                </div>
+                <div class="ms-footer-right">
+                    <a href="contacto.html">Contacto</a>
+                    <a href="proyecto.html">Proyecto de Grado</a>
+                    <span>© 2026 PrimeOS - Jose Rondon. @notinegrito</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
